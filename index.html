@@ -1,210 +1,1491 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velora Antaraal - Quick Enquiry</title>
 
   <!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1656110635706342');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1656110635706342&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Velora Antaraal - Quick Enquiry</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: 'Poppins', sans-serif;
-    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-  }
-  .form-container {
-    background: #fff;
-    width: 100%;
-    max-width: 420px;
-    padding: 35px 28px;
-    border-radius: 20px;
-    box-shadow: 0 20px 60px rgba(0,0,0,0.35);
-    position: relative;
-    overflow: hidden;
-  }
-  .form-container::before {
-    content: "";
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    height: 5px;
-    background: linear-gradient(90deg, #c9a227, #e8c547, #c9a227);
-  }
-  .brand {
-    text-align: center;
-    margin-bottom: 6px;
-  }
-  .brand-name {
-    font-size: 24px;
-    font-weight: 700;
-    letter-spacing: 1px;
-    color: #1a1a2e;
-  }
-  .brand-name span {
-    color: #c9a227;
-  }
-  .brand-tagline {
-    font-size: 12px;
-    font-weight: 400;
-    color: #888;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    margin-top: 4px;
-    margin-bottom: 22px;
-    text-align: center;
-  }
-  .field { margin-bottom: 16px; }
-  label {
-    display: block;
-    font-size: 13px;
-    color: #444;
-    margin-bottom: 6px;
-    font-weight: 500;
-  }
-  input, select {
-    width: 100%;
-    padding: 12px 14px;
-    border: 1.5px solid #e0e0e0;
-    border-radius: 10px;
-    font-size: 14px;
-    font-family: 'Poppins', sans-serif;
-    font-weight: 400;
-    transition: border 0.3s, box-shadow 0.3s;
-    background: #fafafa;
-  }
-  input:focus, select:focus {
-    outline: none;
-    border-color: #c9a227;
-    box-shadow: 0 0 0 3px rgba(201,162,39,0.15);
-    background: #fff;
-  }
-  input::placeholder { color: #aaa; }
-  button {
-    width: 100%;
-    padding: 14px;
-    background: #25D366;
-    color: #fff;
-    border: none;
-    border-radius: 10px;
-    font-size: 15px;
-    font-weight: 600;
-    font-family: 'Poppins', sans-serif;
-    cursor: pointer;
-    margin-top: 8px;
-    transition: background 0.3s, transform 0.15s;
-    letter-spacing: 0.3px;
-  }
-  button:hover { background: #1da851; }
-  button:active { transform: scale(0.98); }
-  .error { color: #e74c3c; font-size: 11px; margin-top: 4px; display: none; }
-</style>
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1656110635706342');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1656110635706342&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg1: #1a1a2e;
+      --bg2: #16213e;
+      --bg3: #0f3460;
+      --gold: #c9a227;
+      --gold-light: #e8c547;
+      --btn-bg: #1a1a2e;
+      --btn-hover: #0f3460;
+      --text: #1a1a2e;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --danger: #dc2626;
+      --info: #2563eb;
+      --warn: #d97706;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, var(--bg1), var(--bg2), var(--bg3));
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      color: var(--text);
+      position: relative;
+    }
+
+    /* Top Action Bar */
+    .top-bar {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      display: none;
+      align-items: center;
+      gap: 8px;
+      z-index: 40;
+    }
+    body.admin-mode .top-bar { display: flex; }
+    .admin-btn {
+      background: rgba(255,255,255,0.14);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .admin-btn:hover { background: rgba(255,255,255,0.24); }
+    .admin-btn:active { transform: scale(0.97); }
+    .badge {
+      background: var(--gold);
+      color: #111827;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      line-height: 1.4;
+    }
+
+    /* Main Form Card */
+    .form-container {
+      background: #fff;
+      width: 100%;
+      max-width: 430px;
+      padding: 36px 28px 30px;
+      border-radius: 20px;
+      box-shadow: 0 22px 60px rgba(0,0,0,0.38);
+      position: relative;
+      overflow: hidden;
+      margin-top: 30px;
+    }
+    .form-container::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light), var(--gold));
+    }
+
+    .brand {
+      text-align: center;
+      margin-bottom: 4px;
+    }
+    .brand-name {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--bg1);
+      line-height: 1.25;
+      word-break: break-word;
+    }
+    .brand-name span { color: var(--gold); }
+    .brand-tagline {
+      font-size: 11px;
+      font-weight: 500;
+      color: #888;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 4px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .status-strip {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    body.admin-mode .status-strip { display: flex; }
+    .status-pill {
+      font-size: 10.5px;
+      font-weight: 500;
+      padding: 3px 9px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .status-pill.ok { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+    .status-pill.pending { background: #fffbeb; color: #b45309; border: 1px solid #fde68a; }
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .status-pill.ok .dot { background: #10b981; }
+    .status-pill.pending .dot { background: #f59e0b; }
+
+    .field { margin-bottom: 15px; }
+    label {
+      display: block;
+      font-size: 12.5px;
+      color: #374151;
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1.5px solid #e0e0e0;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 400;
+      transition: border 0.2s, box-shadow 0.2s, background 0.2s;
+      background: #fafafa;
+      color: #111827;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(201,162,39,0.16);
+      background: #fff;
+    }
+    input.invalid, select.invalid {
+      border-color: var(--danger);
+      box-shadow: 0 0 0 3px rgba(220,38,38,0.10);
+    }
+    input::placeholder { color: #9ca3af; }
+
+    .error-msg {
+      color: var(--danger);
+      font-size: 11px;
+      margin-top: 4px;
+      display: none;
+    }
+    .error-msg.show { display: block; }
+
+    .submit-btn {
+      width: 100%;
+      padding: 13px 16px;
+      background: linear-gradient(135deg, var(--btn-bg), var(--btn-hover));
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 600;
+      font-family: 'Poppins', sans-serif;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: transform 0.15s, opacity 0.2s, box-shadow 0.2s;
+      letter-spacing: 0.2px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 6px 18px rgba(26, 26, 46, 0.22);
+    }
+    .submit-btn:hover { opacity: 0.94; box-shadow: 0 8px 22px rgba(26, 26, 46, 0.30); }
+    .submit-btn:active { transform: scale(0.985); }
+    .submit-btn:disabled { opacity: 0.7; cursor: not-allowed; }
+
+    .helper-note {
+      font-size: 11px;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 12px;
+      line-height: 1.45;
+    }
+
+    /* Success Panel */
+    .success-box {
+      display: none;
+      text-align: center;
+      padding: 14px 4px 4px;
+    }
+    .success-box.show { display: block; }
+    .success-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: #ecfdf5;
+      color: #059669;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+    .success-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--bg1);
+      margin-bottom: 6px;
+    }
+    .success-text {
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+    .secondary-btn {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: #f3f4f6;
+      color: #1f2937;
+      border: 1px solid #e5e7eb;
+      font-size: 13px;
+      font-weight: 500;
+      font-family: 'Poppins', sans-serif;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .secondary-btn:hover { background: #e5e7eb; }
+
+    /* Modal Drawer for Customization */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 60;
+    }
+    .modal-backdrop.open { display: flex; }
+
+    .modal-card {
+      background: #fff;
+      width: 100%;
+      max-width: 600px;
+      max-height: 90vh;
+      border-radius: 18px;
+      box-shadow: 0 25px 70px rgba(0,0,0,0.45);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .modal-header {
+      padding: 16px 20px;
+      background: linear-gradient(135deg, var(--bg1), var(--bg2));
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .modal-header h2 {
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+    }
+    .modal-header p {
+      font-size: 11px;
+      color: rgba(255,255,255,0.72);
+      margin-top: 2px;
+    }
+    .close-btn {
+      background: rgba(255,255,255,0.14);
+      border: none;
+      color: #fff;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .close-btn:hover { background: rgba(255,255,255,0.25); }
+
+    .tabs {
+      display: flex;
+      border-bottom: 1px solid var(--border);
+      background: #f9fafb;
+      padding: 0 12px;
+      gap: 4px;
+      overflow-x: auto;
+    }
+    .tab-btn {
+      border: none;
+      background: transparent;
+      font-family: 'Poppins', sans-serif;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--muted);
+      padding: 11px 12px;
+      cursor: pointer;
+      border-bottom: 2.5px solid transparent;
+      white-space: nowrap;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .tab-btn.active {
+      color: var(--bg1);
+      border-bottom-color: var(--gold);
+      font-weight: 600;
+    }
+
+    .modal-body {
+      padding: 18px 20px;
+      overflow-y: auto;
+      flex: 1;
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    .hint {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 4px;
+      line-height: 1.45;
+    }
+    .row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 520px) {
+      .row-2 { grid-template-columns: 1fr; }
+      .form-container { padding: 30px 20px 24px; }
+    }
+
+    .input-with-btn {
+      display: flex;
+      gap: 8px;
+      align-items: stretch;
+    }
+    .input-with-btn input { flex: 1; }
+    .mini-btn {
+      padding: 0 12px;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+      background: #f3f4f6;
+      color: #111827;
+      font-size: 12px;
+      font-weight: 500;
+      font-family: 'Poppins', sans-serif;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+      transition: background 0.2s;
+    }
+    .mini-btn:hover { background: #e5e7eb; }
+
+    .btn-row {
+      display: flex;
+      gap: 10px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+    .primary-save-btn {
+      flex: 1;
+      padding: 11px 16px;
+      background: var(--bg1);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .primary-save-btn:hover { background: var(--bg3); }
+    .reset-btn {
+      padding: 11px 14px;
+      background: #f3f4f6;
+      color: #374151;
+      border: 1px solid #d1d5db;
+      border-radius: 10px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .reset-btn:hover { background: #e5e7eb; }
+
+    /* Code & Guide box */
+    .callout {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      color: #92400e;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 11.5px;
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+    .steps {
+      font-size: 12px;
+      color: #374151;
+      padding-left: 18px;
+      line-height: 1.65;
+      margin-bottom: 12px;
+    }
+    .code-wrap {
+      position: relative;
+      background: #0f172a;
+      color: #e2e8f0;
+      border-radius: 10px;
+      padding: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      line-height: 1.5;
+      overflow-x: auto;
+      max-height: 230px;
+      white-space: pre;
+    }
+    .copy-code-btn {
+      position: sticky;
+      float: right;
+      top: 0;
+      background: var(--gold);
+      color: #111827;
+      border: none;
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      font-family: 'Poppins', sans-serif;
+      cursor: pointer;
+      margin-left: 8px;
+    }
+
+    /* Leads Table */
+    .leads-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .leads-count { font-size: 12px; color: #374151; font-weight: 500; }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11.5px;
+      min-width: 500px;
+    }
+    th, td {
+      padding: 8px 10px;
+      text-align: left;
+      border-bottom: 1px solid #f1f5f9;
+      vertical-align: middle;
+    }
+    th {
+      background: #f8fafc;
+      font-weight: 600;
+      color: #334155;
+      font-size: 11px;
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: none; }
+    .stage-select {
+      padding: 3px 6px;
+      font-size: 11px;
+      border-radius: 6px;
+      border: 1px solid #d1d5db;
+      background: #fff;
+      width: auto;
+      font-weight: 500;
+    }
+    .empty-leads {
+      text-align: center;
+      padding: 26px 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    /* Password Lock Modal */
+    .lock-card {
+      background: #fff;
+      width: 100%;
+      max-width: 360px;
+      border-radius: 18px;
+      box-shadow: 0 25px 70px rgba(0,0,0,0.45);
+      overflow: hidden;
+      text-align: center;
+    }
+    .lock-card.shake {
+      animation: shakeX 0.35s ease;
+    }
+    @keyframes shakeX {
+      0%, 100% { transform: translateX(0); }
+      20%, 60% { transform: translateX(-8px); }
+      40%, 80% { transform: translateX(8px); }
+    }
+    .lock-body { padding: 22px 20px 20px; }
+    .lock-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(201,162,39,0.14);
+      color: var(--gold);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+    .lock-title { font-size: 16px; font-weight: 700; color: var(--bg1); margin-bottom: 4px; }
+    .lock-sub { font-size: 11.5px; color: var(--muted); margin-bottom: 14px; line-height: 1.45; }
+    .lock-err { color: var(--danger); font-size: 11px; margin-top: 6px; min-height: 16px; }
+    .lock-btn-row { display: flex; gap: 8px; margin-top: 12px; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #111827;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 500;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+      z-index: 90;
+      opacity: 0;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+      max-width: 92vw;
+      text-align: center;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
 </head>
 <body>
 
-<div class="form-container">
-  <div class="brand">
-    <div class="brand-name">Velora <span>Antaraal</span></div>
+  <div class="top-bar">
+    <button type="button" class="admin-btn" id="openSettingsBtn" aria-label="Customize form settings">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="3"></circle>
+        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+      </svg>
+      Customize
+      <span class="badge" id="leadBadge">0</span>
+    </button>
   </div>
-  <div class="brand-tagline">Quick Enquiry</div>
 
-  <form id="leadForm">
+  <div class="form-container">
+    <div class="brand">
+      <div class="brand-name" id="displayBrandName">Velora <span>Antaraal</span></div>
+    </div>
+    <div class="brand-tagline" id="displayTagline">Quick Enquiry</div>
 
-    <div class="field">
-      <label>Name *</label>
-      <input type="text" id="name" placeholder="Enter your name" required>
+    <div class="status-strip">
+      <span class="status-pill pending" id="sheetStatusPill"><span class="dot"></span>Sheet Script Setup Pending</span>
     </div>
 
-    <div class="field">
-      <label>WhatsApp Number *</label>
-      <input type="tel" id="whatsapp" placeholder="10-digit number" maxlength="10" required>
+    <form id="leadForm" novalidate>
+      <div class="field">
+        <label for="name">Name *</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+        <div class="error-msg" id="err-name">Please enter your full name.</div>
+      </div>
+
+      <div class="field">
+        <label for="whatsapp">WhatsApp Number *</label>
+        <input type="tel" id="whatsapp" placeholder="10-digit WhatsApp number" maxlength="10" inputmode="numeric" required>
+        <div class="error-msg" id="err-whatsapp">Enter a valid 10-digit Indian mobile number (6-9...).</div>
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone Number *</label>
+        <input type="tel" id="phone" placeholder="10-digit calling number" maxlength="10" inputmode="numeric" required>
+        <div class="error-msg" id="err-phone">Enter a valid 10-digit Indian phone number (6-9...).</div>
+      </div>
+
+      <div class="field">
+        <label for="wakad">Are you comfortable in Wakad location? *</label>
+        <select id="wakad" required>
+          <option value="">-- Select --</option>
+          <option value="Yes">Yes</option>
+          <option value="No">No</option>
+        </select>
+        <div class="error-msg" id="err-wakad">Please select an option.</div>
+      </div>
+
+      <div class="field">
+        <label for="experience">Years of Experience *</label>
+        <select id="experience" required>
+          <option value="">-- Select --</option>
+          <option value="Fresher">Fresher (0 years)</option>
+          <option value="0-1">0 - 1 year</option>
+          <option value="1-3">1 - 3 years</option>
+          <option value="3-5">3 - 5 years</option>
+          <option value="5+">5+ years</option>
+        </select>
+        <div class="error-msg" id="err-experience">Please select your experience level.</div>
+      </div>
+
+      <button type="submit" class="submit-btn" id="submitBtn">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+        <span id="submitBtnText">Submit Enquiry</span>
+      </button>
+
+      <div class="helper-note" id="destinationNote">
+        Your details are secure &amp; submitted directly to our team.
+      </div>
+    </form>
+
+    <!-- Post-Submit Confirmation -->
+    <div class="success-box" id="successBox">
+      <div class="success-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+      <div class="success-title">Enquiry Submitted!</div>
+      <div class="success-text" id="successText">Thank you! Aapki enquiry successfully submit ho gayi hai. Hamari team jaldi hi aapse contact karegi.</div>
+      <button type="button" class="secondary-btn" id="newEnquiryBtn">Submit Another Enquiry</button>
     </div>
+  </div>
 
-    <div class="field">
-      <label>Phone Number *</label>
-      <input type="tel" id="phone" placeholder="10-digit number" maxlength="10" required>
-    </div>
+  <!-- Customization & Google Sheet Setup Modal -->
+  <div class="modal-backdrop" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="modalTitle">Lead Form Customization &amp; Sheet Sync</h2>
+          <p>Brand, Google Sheet &amp; Meta CAPI Setup</p>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <button type="button" class="mini-btn" id="lockAdminBtn" style="padding:5px 10px;font-size:11px;background:rgba(255,255,255,0.15);color:#fff;border-color:rgba(255,255,255,0.28);">Lock</button>
+          <button type="button" class="close-btn" id="closeSettingsBtn" aria-label="Close settings">&times;</button>
+        </div>
+      </div>
 
-    <div class="field">
-      <label>Are you comfortable in Wakad location? *</label>
-      <select id="wakad" required>
-        <option value="">-- Select --</option>
-        <option value="Yes">Yes</option>
-        <option value="No">No</option>
-      </select>
-    </div>
+      <div class="tabs">
+        <button type="button" class="tab-btn active" data-tab="settings">1. Customize</button>
+        <button type="button" class="tab-btn" data-tab="sheet-setup">2. Google Sheet Setup (CAPI)</button>
+        <button type="button" class="tab-btn" data-tab="leads">3. Leads Log (<span id="tabLeadCount">0</span>)</button>
+      </div>
 
-    <div class="field">
-      <label>Years of Experience *</label>
-      <select id="experience" required>
-        <option value="">-- Select --</option>
-        <option value="Fresher">Fresher (0 years)</option>
-        <option value="0-1">0 - 1 year</option>
-        <option value="1-3">1 - 3 years</option>
-        <option value="3-5">3 - 5 years</option>
-        <option value="5+">5+ years</option>
-      </select>
-    </div>
+      <div class="modal-body">
+        <!-- Tab 1: Customization -->
+        <div class="tab-panel active" id="panel-settings">
+          <div class="row-2">
+            <div class="field">
+              <label for="cfgBrand">Brand Name *</label>
+              <input type="text" id="cfgBrand" placeholder="e.g., Velora Antaraal">
+              <div class="hint">Heading, page title aur Google Sheet mein update hoga.</div>
+            </div>
+            <div class="field">
+              <label for="cfgTagline">Subtitle / Tagline</label>
+              <input type="text" id="cfgTagline" placeholder="e.g., Quick Enquiry">
+              <div class="hint">Brand ke neeche dikhne wala chhota label.</div>
+            </div>
+          </div>
 
-    <button type="submit">Submit & Send on WhatsApp</button>
-  </form>
-</div>
+          <div class="field">
+            <label for="cfgPixel">Meta Pixel ID</label>
+            <input type="text" id="cfgPixel" placeholder="1656110635706342">
+            <div class="hint">Submit par <code>Lead</code> event + unique <code>event_id</code> fire hoga.</div>
+          </div>
 
-<script>
-  // 🔴 REPLACE WITH YOUR WHATSAPP NUMBER (country code, no + or spaces)
-  const YOUR_WHATSAPP_NUMBER = "917705965556";
+          <div class="field">
+            <label for="cfgSheetLink">Google Sheet Link *</label>
+            <div class="input-with-btn">
+              <input type="url" id="cfgSheetLink" placeholder="https://docs.google.com/spreadsheets/d/...">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="mini-btn" id="openSheetAnchor">Open Sheet</a>
+            </div>
+            <div class="hint">Aapki main Google Sheet ka link (yahan Qualified / Unqualified / Cold status update karenge).</div>
+          </div>
 
-  const form = document.getElementById("leadForm");
+          <div class="field">
+            <label for="cfgScriptUrl">Google Apps Script Web App URL (Live Auto-Sync ke liye)</label>
+            <input type="url" id="cfgScriptUrl" placeholder="https://script.google.com/macros/s/AKfycb.../exec">
+            <div class="hint">Direct browser se Google Sheet row add karne ke liye Tab 2 ka code apni Sheet mein paste karke Web App URL yahan dalen.</div>
+          </div>
 
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
+          <div class="field">
+            <label for="cfgAdminPassword">Admin Panel Password (Change Password)</label>
+            <div class="input-with-btn">
+              <input type="password" id="cfgAdminPassword" placeholder="Set custom password">
+              <button type="button" class="mini-btn" id="toggleCfgPwdBtn">Show</button>
+            </div>
+            <div class="hint">Customize tab kholne ke liye yahi password lagega. Default: <code>admin123</code></div>
+          </div>
 
-    const name = document.getElementById("name").value.trim();
-    const whatsapp = document.getElementById("whatsapp").value.trim();
-    const phone = document.getElementById("phone").value.trim();
-    const wakad = document.getElementById("wakad").value;
-    const experience = document.getElementById("experience").value;
+          <div class="btn-row">
+            <button type="button" class="primary-save-btn" id="saveSettingsBtn">Save Customization</button>
+            <button type="button" class="reset-btn" id="resetSettingsBtn">Reset Defaults</button>
+          </div>
+        </div>
 
-    const phoneRegex = /^[6-9]\d{9}$/;
-    if (!name || !phoneRegex.test(whatsapp) || !phoneRegex.test(phone) || !wakad || !experience) {
-      alert("Please fill all fields correctly.");
-      return;
+        <!-- Tab 2: Google Sheet Setup -->
+        <div class="tab-panel" id="panel-sheet-setup">
+          <div class="callout">
+            <strong>Important:</strong> Raw Google Sheet <code>/edit</code> link par security ki wajah se form direct row write nahi kar sakta. Neeche diya gaya free <strong>Apps Script</strong> lagane se har submit hui lead automatically Google Sheet mein aa jayegi (<code>Lead Status</code> aur <code>Event ID</code> ke saath, Meta CAPI ke liye ready).
+          </div>
+          <ol class="steps">
+            <li>Apni Google Sheet kholein (<strong>Customize tab → Open Sheet</strong>).</li>
+            <li>Menu mein <strong>Extensions → Apps Script</strong> par click karein.</li>
+            <li>Neeche wala code copy karke paste karein aur <strong>Save</strong> karein.</li>
+            <li><strong>Deploy → New deployment → Web app</strong> select karein. <em>Who has access</em> ko <strong>Anyone</strong> rakhein → <strong>Deploy</strong> karein.</li>
+            <li>Jo <code>https://script.google.com/.../exec</code> URL mile, use <strong>Tab 1 (Google Apps Script Web App URL)</strong> mein paste karke Save karein!</li>
+          </ol>
+
+          <div class="code-wrap">
+            <button type="button" class="copy-code-btn" id="copyScriptBtn">Copy Code</button>
+<code id="appsScriptCode">function doPost(e) {
+  try {
+    var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+    var headers = [
+      "Timestamp", "Brand", "Name", "WhatsApp", "Phone",
+      "Wakad Location", "Experience", "Lead Status", "Meta Event ID", "Source"
+    ];
+
+    if (sheet.getLastRow() === 0) {
+      sheet.appendRow(headers);
+      var statusRule = SpreadsheetApp.newDataValidation()
+        .requireValueInList(["Qualified", "Unqualified", "Cold"], true)
+        .setAllowInvalid(false)
+        .build();
+      sheet.getRange("H2:H5000").setDataValidation(statusRule);
     }
 
-    const message =
-      `*Velora Antaraal - New Lead*%0A%0A` +
-      `Name: ${name}%0A` +
-      `WhatsApp: ${whatsapp}%0A` +
-      `Phone: ${phone}%0A` +
-      `Comfortable in Wakad: ${wakad}%0A` +
-      `Experience: ${experience}`;
+    var data = JSON.parse(e.postData.contents);
+    sheet.appendRow([
+      data.timestamp || new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" }),
+      data.brand || "",
+      data.name || "",
+      "'" + (data.whatsapp || ""),
+      "'" + (data.phone || ""),
+      data.wakad || "",
+      data.experience || "",
+      data.leadStatus || "",
+      data.eventId || "",
+      "Lead Form"
+    ]);
 
-    const url = `https://wa.me/${YOUR_WHATSAPP_NUMBER}?text=${message}`;
-    window.open(url, "_blank");
+    return ContentService
+      .createTextOutput(JSON.stringify({ ok: true }))
+      .setMimeType(ContentService.MimeType.JSON);
+  } catch (err) {
+    return ContentService
+      .createTextOutput(JSON.stringify({ ok: false, error: err.message }))
+      .setMimeType(ContentService.MimeType.JSON);
+  }
+}</code>
+          </div>
+          <p class="hint" style="margin-top:8px;">
+            <strong>Meta CAPI Tip:</strong> Sheet mein <code>H</code> column (<strong>Lead Status</strong>) mein sirf 3 options ka dropdown milega: <code>Qualified</code>, <code>Unqualified</code>, <code>Cold</code>. Is column ko Zapier / Make / Meta CAPI webhook se connect karke offline conversion events bhej sakte hain (<code>Meta Event ID</code> deduplication ke liye).
+          </p>
+        </div>
 
-    form.reset();
-  });
-</script>
+        <!-- Tab 3: Leads Log -->
+        <div class="tab-panel" id="panel-leads">
+          <div class="leads-toolbar">
+            <span class="leads-count" id="leadsSummaryText">0 leads saved locally</span>
+            <div style="display:flex; gap:6px;">
+              <button type="button" class="mini-btn" id="exportCsvBtn" style="padding:6px 10px;">Export CSV</button>
+              <button type="button" class="mini-btn" id="clearLeadsBtn" style="padding:6px 10px; color:#dc2626;">Clear</button>
+            </div>
+          </div>
+          <div class="table-wrap" id="leadsTableWrap">
+            <div class="empty-leads">Abhi koi lead submit nahi hui hai. Form fill karke test karein!</div>
+          </div>
+          <p class="hint" style="margin-top:8px;">
+            Yeh backup log browser mein save hota hai. Har lead ka status (Qualified / Unqualified / Cold) yahan se bhi set aur CSV export kar sakte hain.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
 
+  <!-- Admin Password Modal -->
+  <div class="modal-backdrop" id="passwordModal" role="dialog" aria-modal="true" aria-labelledby="lockTitle">
+    <div class="lock-card" id="lockCard">
+      <div class="lock-body">
+        <div class="lock-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+        </div>
+        <div class="lock-title" id="lockTitle">Admin Password</div>
+        <div class="lock-sub">Customization panel kholne ke liye password enter karein.</div>
+        <form id="passwordForm" autocomplete="off">
+          <div class="input-with-btn">
+            <input type="password" id="adminPwdInput" placeholder="Enter password" required>
+            <button type="button" class="mini-btn" id="toggleUnlockPwdBtn">Show</button>
+          </div>
+          <div class="lock-err" id="lockErr"></div>
+          <div class="lock-btn-row">
+            <button type="button" class="secondary-btn" id="cancelPwdBtn" style="flex:1;">Cancel</button>
+            <button type="submit" class="primary-save-btn" style="flex:1;">Unlock</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const STORAGE_CFG_KEY = "lead_form_custom_config_v1";
+      const STORAGE_LEADS_KEY = "lead_form_local_leads_v1";
+
+      const DEFAULT_CONFIG = {
+        brandName: "Velora Antaraal",
+        tagline: "Quick Enquiry",
+        sheetLink: "https://docs.google.com/spreadsheets/d/1JLBEC03gcOrP1gEYFa7Mds8i54lxnA8ZTrPoIZKm-Kc/edit?usp=sharing",
+        scriptUrl: "",
+        pixelId: "1656110635706342",
+        adminPassword: "admin123"
+      };
+
+      function safeReadJSON(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          if (!raw) return fallback;
+          return JSON.parse(raw);
+        } catch (err) {
+          return fallback;
+        }
+      }
+
+      function safeWriteJSON(key, val) {
+        try {
+          localStorage.setItem(key, JSON.stringify(val));
+        } catch (err) {
+          // ignore storage errors in restricted environments
+        }
+      }
+
+      function escapeHtml(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function showToast(msg, duration = 3000) {
+        const toast = document.getElementById("toast");
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(showToast._timer);
+        showToast._timer = setTimeout(() => {
+          toast.classList.remove("show");
+        }, duration);
+      }
+
+      function generateEventId() {
+        const rand = Math.random().toString(36).slice(2, 8).toUpperCase();
+        return `LEAD_${Date.now()}_${rand}`;
+      }
+
+      function fallbackCopyText(text) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        let ok = false;
+        try {
+          ok = document.execCommand("copy");
+        } catch (e) {
+          ok = false;
+        }
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      function copyToClipboard(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          return navigator.clipboard.writeText(text).then(() => true).catch(() => fallbackCopyText(text));
+        }
+        return Promise.resolve(fallbackCopyText(text));
+      }
+
+      // State
+      let config = Object.assign({}, DEFAULT_CONFIG, safeReadJSON(STORAGE_CFG_KEY, {}));
+      let leads = safeReadJSON(STORAGE_LEADS_KEY, []);
+      if (!Array.isArray(leads)) leads = [];
+
+      // Elements
+      const displayBrandName = document.getElementById("displayBrandName");
+      const displayTagline = document.getElementById("displayTagline");
+      const sheetStatusPill = document.getElementById("sheetStatusPill");
+      const destinationNote = document.getElementById("destinationNote");
+      const leadBadge = document.getElementById("leadBadge");
+      const tabLeadCount = document.getElementById("tabLeadCount");
+
+      const leadForm = document.getElementById("leadForm");
+      const submitBtn = document.getElementById("submitBtn");
+      const submitBtnText = document.getElementById("submitBtnText");
+      const successBox = document.getElementById("successBox");
+      const successText = document.getElementById("successText");
+      const newEnquiryBtn = document.getElementById("newEnquiryBtn");
+
+      const settingsModal = document.getElementById("settingsModal");
+      const openSettingsBtn = document.getElementById("openSettingsBtn");
+      const closeSettingsBtn = document.getElementById("closeSettingsBtn");
+
+      const cfgBrand = document.getElementById("cfgBrand");
+      const cfgTagline = document.getElementById("cfgTagline");
+      const cfgPixel = document.getElementById("cfgPixel");
+      const cfgSheetLink = document.getElementById("cfgSheetLink");
+      const cfgScriptUrl = document.getElementById("cfgScriptUrl");
+      const cfgAdminPassword = document.getElementById("cfgAdminPassword");
+      const toggleCfgPwdBtn = document.getElementById("toggleCfgPwdBtn");
+      const lockAdminBtn = document.getElementById("lockAdminBtn");
+      const passwordModal = document.getElementById("passwordModal");
+      const lockCard = document.getElementById("lockCard");
+      const passwordForm = document.getElementById("passwordForm");
+      const adminPwdInput = document.getElementById("adminPwdInput");
+      const toggleUnlockPwdBtn = document.getElementById("toggleUnlockPwdBtn");
+      const lockErr = document.getElementById("lockErr");
+      const cancelPwdBtn = document.getElementById("cancelPwdBtn");
+      const openSheetAnchor = document.getElementById("openSheetAnchor");
+      const saveSettingsBtn = document.getElementById("saveSettingsBtn");
+      const resetSettingsBtn = document.getElementById("resetSettingsBtn");
+
+      const copyScriptBtn = document.getElementById("copyScriptBtn");
+      const appsScriptCode = document.getElementById("appsScriptCode");
+      const leadsSummaryText = document.getElementById("leadsSummaryText");
+      const leadsTableWrap = document.getElementById("leadsTableWrap");
+      const exportCsvBtn = document.getElementById("exportCsvBtn");
+      const clearLeadsBtn = document.getElementById("clearLeadsBtn");
+
+      function renderBrandName(name) {
+        const clean = (name || DEFAULT_CONFIG.brandName).trim();
+        const parts = clean.split(/\s+/);
+        if (parts.length > 1) {
+          const last = parts.pop();
+          displayBrandName.innerHTML = `${escapeHtml(parts.join(" "))} <span>${escapeHtml(last)}</span>`;
+        } else {
+          displayBrandName.innerHTML = `<span>${escapeHtml(clean)}</span>`;
+        }
+        document.title = `${clean} - ${config.tagline || "Quick Enquiry"}`;
+      }
+
+      function applyConfigToUI() {
+        renderBrandName(config.brandName);
+        displayTagline.textContent = config.tagline || "Quick Enquiry";
+
+        const hasScript = /^https:\/\/script\.google\.com\//.test((config.scriptUrl || "").trim());
+        if (hasScript) {
+          sheetStatusPill.className = "status-pill ok";
+          sheetStatusPill.innerHTML = `<span class="dot"></span>Google Sheet Live`;
+        } else {
+          sheetStatusPill.className = "status-pill pending";
+          sheetStatusPill.innerHTML = `<span class="dot"></span>Sheet Script Setup Pending`;
+        }
+
+        if (document.body.classList.contains("admin-mode")) {
+          destinationNote.textContent = hasScript
+            ? "Admin: Leads sync directly to Google Sheet (Live)."
+            : "Admin: Add Apps Script Web App URL in Customize for live Sheet sync.";
+        } else {
+          destinationNote.textContent = "Your details are secure & submitted directly to our team.";
+        }
+
+        // Sync modal fields
+        cfgBrand.value = config.brandName;
+        cfgTagline.value = config.tagline;
+        cfgPixel.value = config.pixelId;
+        cfgSheetLink.value = config.sheetLink;
+        cfgScriptUrl.value = config.scriptUrl;
+        if (cfgAdminPassword) cfgAdminPassword.value = config.adminPassword || "admin123";
+        openSheetAnchor.href = config.sheetLink || "https://docs.google.com/spreadsheets/";
+      }
+
+      function renderLeads() {
+        const count = leads.length;
+        leadBadge.textContent = count;
+        tabLeadCount.textContent = count;
+        leadsSummaryText.textContent = `${count} lead${count === 1 ? "" : "s"} saved locally`;
+
+        if (count === 0) {
+          leadsTableWrap.innerHTML = `<div class="empty-leads">Abhi koi lead submit nahi hui hai. Form fill karke test karein!</div>`;
+          return;
+        }
+
+        const stages = ["Qualified", "Unqualified", "Cold"];
+        const rowsHtml = leads.map((item) => {
+          const opts = `<option value="" ${!item.leadStatus ? "selected" : ""}>-- Select --</option>` +
+            stages.map((st) => `<option value="${st}" ${item.leadStatus === st ? "selected" : ""}>${st}</option>`).join("");
+          const syncLabel = item.sheetStatus === "sent"
+            ? `<span style="color:#047857;font-weight:600;">Sent</span>`
+            : item.sheetStatus === "failed"
+              ? `<span style="color:#dc2626;font-weight:600;">Failed</span>`
+              : `<span style="color:#b45309;font-weight:500;">Pending URL</span>`;
+          return `
+            <tr>
+              <td>
+                <div style="font-weight:600;color:#111827;">${escapeHtml(item.name)}</div>
+                <div style="font-size:10px;color:#6b7280;">${escapeHtml(item.timestamp)}</div>
+              </td>
+              <td>
+                <div>WA: ${escapeHtml(item.whatsapp)}</div>
+                <div style="font-size:10.5px;color:#6b7280;">Ph: ${escapeHtml(item.phone)}</div>
+              </td>
+              <td>
+                <div>Wakad: <strong>${escapeHtml(item.wakad)}</strong></div>
+                <div style="font-size:10.5px;color:#6b7280;">Exp: ${escapeHtml(item.experience)}</div>
+              </td>
+              <td>
+                <select class="stage-select" data-lead-id="${escapeHtml(item.eventId)}" aria-label="Lead status for ${escapeHtml(item.name)}">${opts}</select>
+              </td>
+              <td>${syncLabel}</td>
+            </tr>`;
+        }).join("");
+
+        leadsTableWrap.innerHTML = `
+          <table>
+            <thead>
+              <tr>
+                <th>Lead</th>
+                <th>Contact</th>
+                <th>Details</th>
+                <th>Status (CAPI)</th>
+                <th>Sheet</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>`;
+      }
+
+      // Delegate lead status changes
+      leadsTableWrap.addEventListener("change", (e) => {
+        if (e.target.classList.contains("stage-select")) {
+          const id = e.target.getAttribute("data-lead-id");
+          const target = leads.find((l) => l.eventId === id);
+          if (target) {
+            target.leadStatus = e.target.value;
+            safeWriteJSON(STORAGE_LEADS_KEY, leads);
+            showToast(`Status updated to ${target.leadStatus}`);
+          }
+        }
+      });
+
+      // Modal open/close & tabs
+      function openModal(tabName) {
+        applyConfigToUI();
+        renderLeads();
+        settingsModal.classList.add("open");
+        if (tabName) switchTab(tabName);
+      }
+      function closeModal() {
+        settingsModal.classList.remove("open");
+      }
+      function switchTab(tabId) {
+        document.querySelectorAll(".tab-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.getAttribute("data-tab") === tabId);
+        });
+        document.querySelectorAll(".tab-panel").forEach((panel) => {
+          panel.classList.toggle("active", panel.id === `panel-${tabId}`);
+        });
+      }
+
+      openSettingsBtn.addEventListener("click", () => isAdminUnlocked ? openModal("settings") : promptPassword("settings"));
+      closeSettingsBtn.addEventListener("click", closeModal);
+      settingsModal.addEventListener("click", (e) => {
+        if (e.target === settingsModal) closeModal();
+      });
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => switchTab(btn.getAttribute("data-tab")));
+      });
+
+      cfgSheetLink.addEventListener("input", () => {
+        openSheetAnchor.href = cfgSheetLink.value.trim() || "https://docs.google.com/spreadsheets/";
+      });
+
+      // Save & Reset Settings
+      saveSettingsBtn.addEventListener("click", () => {
+        const brandVal = cfgBrand.value.trim();
+        const sheetVal = cfgSheetLink.value.trim();
+        const scriptVal = cfgScriptUrl.value.trim();
+        const pixelVal = cfgPixel.value.trim();
+
+        if (!brandVal) {
+          showToast("Brand name zaroori hai.");
+          cfgBrand.focus();
+          return;
+        }
+        if (scriptVal && !/^https:\/\/script\.google\.com\//.test(scriptVal)) {
+          showToast("Apps Script URL https://script.google.com/ se shuru hona chahiye.");
+          cfgScriptUrl.focus();
+          return;
+        }
+
+        config = {
+          brandName: brandVal,
+          tagline: cfgTagline.value.trim() || "Quick Enquiry",
+          sheetLink: sheetVal || DEFAULT_CONFIG.sheetLink,
+          scriptUrl: scriptVal,
+          pixelId: pixelVal || DEFAULT_CONFIG.pixelId,
+          adminPassword: (cfgAdminPassword.value || "").trim() || config.adminPassword || DEFAULT_CONFIG.adminPassword
+        };
+
+        safeWriteJSON(STORAGE_CFG_KEY, config);
+        applyConfigToUI();
+
+        if (typeof window.fbq === "function" && config.pixelId) {
+          try { window.fbq("init", config.pixelId); } catch (e) {}
+        }
+
+        showToast("Settings saved! Brand & Google Sheet updated.");
+        closeModal();
+      });
+
+      resetSettingsBtn.addEventListener("click", () => {
+        config = Object.assign({}, DEFAULT_CONFIG);
+        safeWriteJSON(STORAGE_CFG_KEY, config);
+        applyConfigToUI();
+        showToast("Default settings restored.");
+      });
+
+      // Copy Apps Script code
+      copyScriptBtn.addEventListener("click", () => {
+        const codeText = appsScriptCode.textContent;
+        copyToClipboard(codeText).then((ok) => {
+          showToast(ok ? "Apps Script code copied!" : "Select & copy the code manually.");
+          copyScriptBtn.textContent = ok ? "Copied!" : "Copy Code";
+          setTimeout(() => { copyScriptBtn.textContent = "Copy Code"; }, 1800);
+        });
+      });
+
+      // Export CSV
+      exportCsvBtn.addEventListener("click", () => {
+        if (leads.length === 0) {
+          showToast("Export ke liye koi lead nahi hai.");
+          return;
+        }
+        const header = ["Timestamp", "Brand", "Name", "WhatsApp", "Phone", "Wakad Location", "Experience", "Lead Status", "Meta Event ID", "Sheet Sync"];
+        const csvCell = (v) => `"${String(v || "").replace(/"/g, '""')}"`;
+        const lines = [header.join(",")].concat(
+          leads.map((l) => [
+            l.timestamp, l.brand, l.name, l.whatsapp, l.phone,
+            l.wakad, l.experience, l.leadStatus, l.eventId, l.sheetStatus
+          ].map(csvCell).join(","))
+        );
+        const blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8;" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `${(config.brandName || "leads").toLowerCase().replace(/[^a-z0-9]+/g, "-")}-leads.csv`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast("CSV downloaded!");
+      });
+
+      clearLeadsBtn.addEventListener("click", () => {
+        leads = [];
+        safeWriteJSON(STORAGE_LEADS_KEY, leads);
+        renderLeads();
+        showToast("Local leads log cleared.");
+      });
+
+      // Inline numeric cleanup
+      ["whatsapp", "phone"].forEach((id) => {
+        const el = document.getElementById(id);
+        el.addEventListener("input", () => {
+          el.value = el.value.replace(/\D/g, "").slice(0, 10);
+          clearFieldError(id);
+        });
+      });
+      ["name", "wakad", "experience"].forEach((id) => {
+        const el = document.getElementById(id);
+        el.addEventListener("input", () => clearFieldError(id));
+        el.addEventListener("change", () => clearFieldError(id));
+      });
+
+      function setFieldError(id, show) {
+        const input = document.getElementById(id);
+        const err = document.getElementById(`err-${id}`);
+        if (input) input.classList.toggle("invalid", show);
+        if (err) err.classList.toggle("show", show);
+      }
+      function clearFieldError(id) { setFieldError(id, false); }
+
+      // Submit Handler — Direct to Google Sheet (No WhatsApp Redirect)
+      leadForm.addEventListener("submit", async function (e) {
+        e.preventDefault();
+
+        const name = document.getElementById("name").value.trim();
+        const whatsapp = document.getElementById("whatsapp").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const wakad = document.getElementById("wakad").value;
+        const experience = document.getElementById("experience").value;
+
+        const phoneRegex = /^[6-9]\d{9}$/;
+        let valid = true;
+
+        if (!name) { setFieldError("name", true); valid = false; } else { setFieldError("name", false); }
+        if (!phoneRegex.test(whatsapp)) { setFieldError("whatsapp", true); valid = false; } else { setFieldError("whatsapp", false); }
+        if (!phoneRegex.test(phone)) { setFieldError("phone", true); valid = false; } else { setFieldError("phone", false); }
+        if (!wakad) { setFieldError("wakad", true); valid = false; } else { setFieldError("wakad", false); }
+        if (!experience) { setFieldError("experience", true); valid = false; } else { setFieldError("experience", false); }
+
+        if (!valid) {
+          showToast("Please fill all required fields correctly.");
+          return;
+        }
+
+        const eventId = generateEventId();
+        const timestamp = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" });
+        const payload = {
+          timestamp,
+          brand: config.brandName,
+          name,
+          whatsapp,
+          phone,
+          wakad,
+          experience,
+          leadStatus: "",
+          eventId,
+          sheetStatus: "pending"
+        };
+
+        submitBtn.disabled = true;
+        submitBtnText.textContent = "Submitting Lead...";
+
+        // 1. Meta Pixel Lead Event (with eventID for CAPI deduplication)
+        if (typeof window.fbq === "function") {
+          try {
+            window.fbq("track", "Lead", {
+              content_name: config.brandName,
+              value: 0,
+              currency: "INR"
+            }, { eventID: eventId });
+          } catch (err) {}
+        }
+
+        // 2. Send directly to Google Sheet via Apps Script Web App URL
+        const scriptUrl = (config.scriptUrl || "").trim();
+        if (scriptUrl && /^https:\/\/script\.google\.com\//.test(scriptUrl)) {
+          try {
+            await fetch(scriptUrl, {
+              method: "POST",
+              mode: "no-cors",
+              headers: { "Content-Type": "text/plain;charset=utf-8" },
+              body: JSON.stringify(payload)
+            });
+            payload.sheetStatus = "sent";
+          } catch (err) {
+            payload.sheetStatus = "failed";
+          }
+        }
+
+        // Save backup locally
+        leads.unshift(payload);
+        if (leads.length > 200) leads = leads.slice(0, 200);
+        safeWriteJSON(STORAGE_LEADS_KEY, leads);
+        renderLeads();
+
+        // 3. Show confirmation directly (no WhatsApp redirect)
+        if (payload.sheetStatus === "sent") {
+          successText.textContent = "Thank you! Aapki enquiry directly submit ho gayi hai. Hamari team jaldi hi aapse contact karegi.";
+        } else if (payload.sheetStatus === "failed") {
+          successText.textContent = "Aapki enquiry receive ho gayi hai (local backup saved).";
+        } else {
+          successText.textContent = "Thank you! Aapki enquiry submit ho gayi hai. Live Google Sheet sync ke liye Admin panel mein Apps Script URL add karein.";
+        }
+
+        leadForm.style.display = "none";
+        successBox.classList.add("show");
+
+        submitBtn.disabled = false;
+        submitBtnText.textContent = "Submit Enquiry";
+        showToast(
+          payload.sheetStatus === "sent"
+            ? "Lead directly Google Sheet mein save ho gayi!"
+            : payload.sheetStatus === "failed"
+              ? "Sheet sync failed — backup locally save ho gaya."
+              : "Lead submitted! (Sheet auto-sync ke liye Apps Script URL lagayein)"
+        );
+      });
+
+      newEnquiryBtn.addEventListener("click", () => {
+        leadForm.reset();
+        successBox.classList.remove("show");
+        leadForm.style.display = "block";
+      });
+
+      // Password-Protected Admin Mode (hidden from normal Ad visitors)
+      let isAdminUnlocked = false;
+      let pendingTab = "settings";
+
+      function promptPassword(tabName) {
+        pendingTab = tabName || "settings";
+        lockErr.textContent = "";
+        adminPwdInput.value = "";
+        adminPwdInput.type = "password";
+        toggleUnlockPwdBtn.textContent = "Show";
+        passwordModal.classList.add("open");
+        setTimeout(() => adminPwdInput.focus(), 60);
+      }
+
+      function closePasswordModal() {
+        passwordModal.classList.remove("open");
+      }
+
+      function enableAdminMode(openPanel) {
+        if (!isAdminUnlocked) {
+          if (openPanel) {
+            promptPassword("settings");
+          }
+          return;
+        }
+        document.body.classList.add("admin-mode");
+        applyConfigToUI();
+        if (openPanel) {
+          openModal("settings");
+        }
+      }
+
+      function lockAdminPanel() {
+        isAdminUnlocked = false;
+        document.body.classList.remove("admin-mode");
+        closeModal();
+        applyConfigToUI();
+        showToast("Admin panel locked.");
+      }
+
+      toggleUnlockPwdBtn.addEventListener("click", () => {
+        const isHidden = adminPwdInput.type === "password";
+        adminPwdInput.type = isHidden ? "text" : "password";
+        toggleUnlockPwdBtn.textContent = isHidden ? "Hide" : "Show";
+      });
+
+      toggleCfgPwdBtn.addEventListener("click", () => {
+        const isHidden = cfgAdminPassword.type === "password";
+        cfgAdminPassword.type = isHidden ? "text" : "password";
+        toggleCfgPwdBtn.textContent = isHidden ? "Hide" : "Show";
+      });
+
+      cancelPwdBtn.addEventListener("click", closePasswordModal);
+      lockAdminBtn.addEventListener("click", lockAdminPanel);
+      passwordModal.addEventListener("click", (e) => {
+        if (e.target === passwordModal) closePasswordModal();
+      });
+
+      passwordForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const entered = adminPwdInput.value;
+        const expected = config.adminPassword || DEFAULT_CONFIG.adminPassword;
+        if (entered === expected) {
+          isAdminUnlocked = true;
+          closePasswordModal();
+          document.body.classList.add("admin-mode");
+          applyConfigToUI();
+          openModal(pendingTab);
+          showToast("Admin customization unlocked!");
+        } else {
+          lockErr.textContent = "Galat password! Dobara try karein.";
+          lockCard.classList.remove("shake");
+          void lockCard.offsetWidth;
+          lockCard.classList.add("shake");
+          adminPwdInput.select();
+        }
+      });
+
+      // 1. Unlock via URL parameter: ?admin=true
+      try {
+        const params = new URLSearchParams(window.location.search);
+        if (params.get("admin") === "true") {
+          promptPassword("settings");
+        }
+      } catch (err) {}
+
+      // 2. Unlock via 5 quick taps on tagline ("QUICK ENQUIRY")
+      let tapCount = 0;
+      let tapTimer = null;
+      displayTagline.style.userSelect = "none";
+      displayTagline.style.cursor = "default";
+      displayTagline.addEventListener("click", () => {
+        tapCount += 1;
+        clearTimeout(tapTimer);
+        tapTimer = setTimeout(() => { tapCount = 0; }, 1600);
+        if (tapCount >= 5) {
+          tapCount = 0;
+          promptPassword("settings");
+        }
+      });
+
+      // 3. Unlock via keyboard shortcut: Ctrl + Shift + A
+      document.addEventListener("keydown", (e) => {
+        if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === "a") {
+          e.preventDefault();
+          promptPassword("settings");
+        }
+      });
+
+      // Initialize
+      applyConfigToUI();
+      renderLeads();
+    })();
+  </script>
 </body>
 </html>
